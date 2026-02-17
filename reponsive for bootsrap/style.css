@@ -1,0 +1,109 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    background-color: black;
+}
+.parent .logo{
+    color:white;
+    font-size: xx-large;
+    font-family:'Times New Roman', Times, serif;
+    &:hover{
+        color:whitesmoke;
+    }
+}
+.parent li a{
+    color: aliceblue;
+    &:hover{
+        color: aqua;
+    }
+}   
+
+.nav{
+
+    display: flex;
+    align-items: center;
+    justify-content:end;
+    gap:10px;
+    text-align: center;
+    width: 80%;
+    font-weight: 600;
+    padding: 5px;
+    
+}
+
+
+.logo{
+    color: green;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40%;
+}
+
+
+.card-body{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color:transparent;
+}
+
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-text{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.card-text p{
+    display: flex;
+    width: 50%;
+}
+
+.hero-btn{
+    width: 9%;
+    padding: 4px;
+    background-color: gold;
+    margin-top: 5px;
+    margin-bottom: 20px;
+
+    &:hover{
+        background-color: goldenrod;
+        color: white;
+        border: 1px solid whitesmoke;
+    }
+}
+
+@media screen and (max-width:550px) {
+    .hero-btn{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40%;
+    }   
+}
+
+@media screen and (max-width:550px) {
+    .card-text{
+        padding: 10px;
+        width: 90%;
+        background-color: red;
+        display: inline-block;
+    }   
+}
+
+@media screen and (max-width:550px) {
+    .card-text img{
+        width: 100%;
+        display: inline-block;
+        border: 1px solid black;
+    }
+}
